@@ -1,7 +1,7 @@
 {
  "chainrings": {
   "file": "specs/chainrings.jsonl",
-  "count": 378
+  "count": 382
  },
  "hubs": {
   "file": "specs/hubs.jsonl",
@@ -9,11 +9,11 @@
  },
  "stems": {
   "file": "specs/stems.jsonl",
-  "count": 231
+  "count": 232
  },
  "cogs": {
   "file": "specs/cogs.jsonl",
-  "count": 173
+  "count": 174
  },
  "handlebars": {
   "file": "specs/handlebars.jsonl",
@@ -21,7 +21,7 @@
  },
  "handlebar-stem-grip-sets": {
   "file": "specs/handlebar-stem-grip-sets.jsonl",
-  "count": 151
+  "count": 157
  },
  "pedals": {
   "file": "specs/pedals.jsonl",
@@ -29,7 +29,7 @@
  },
  "saddles": {
   "file": "specs/saddles.jsonl",
-  "count": 138
+  "count": 142
  },
  "wheelsets": {
   "file": "specs/wheelsets.jsonl",
@@ -41,7 +41,7 @@
  },
  "seatposts": {
   "file": "specs/seatposts.jsonl",
-  "count": 99
+  "count": 102
  },
  "cranks": {
   "file": "specs/cranks.jsonl",
@@ -57,7 +57,7 @@
  },
  "chains": {
   "file": "specs/chains.jsonl",
-  "count": 55
+  "count": 64
  },
  "tools": {
   "file": "specs/tools.jsonl",
@@ -81,6 +81,6 @@
  },
  "bric-a-brac": {
   "file": "specs/bric-a-brac.jsonl",
-  "count": 605
+  "count": 613
  }
 }
