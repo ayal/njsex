@@ -45,11 +45,11 @@
  },
  "cranks": {
   "file": "specs/cranks.jsonl",
-  "count": 100
+  "count": 103
  },
  "clips-and-straps": {
   "file": "specs/clips-and-straps.jsonl",
-  "count": 63
+  "count": 64
  },
  "bottom-brackets": {
   "file": "specs/bottom-brackets.jsonl",
@@ -81,6 +81,6 @@
  },
  "bric-a-brac": {
   "file": "specs/bric-a-brac.jsonl",
-  "count": 613
+  "count": 614
  }
 }
