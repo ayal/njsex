@@ -5,11 +5,11 @@
  },
  "hubs": {
   "file": "specs/hubs.jsonl",
-  "count": 344
+  "count": 346
  },
  "stems": {
   "file": "specs/stems.jsonl",
-  "count": 232
+  "count": 235
  },
  "cogs": {
   "file": "specs/cogs.jsonl",
@@ -29,7 +29,7 @@
  },
  "saddles": {
   "file": "specs/saddles.jsonl",
-  "count": 142
+  "count": 144
  },
  "wheelsets": {
   "file": "specs/wheelsets.jsonl",
@@ -37,27 +37,27 @@
  },
  "forks": {
   "file": "specs/forks.jsonl",
-  "count": 85
+  "count": 87
  },
  "seatposts": {
   "file": "specs/seatposts.jsonl",
-  "count": 102
+  "count": 105
  },
  "cranks": {
   "file": "specs/cranks.jsonl",
-  "count": 103
+  "count": 108
  },
  "clips-and-straps": {
   "file": "specs/clips-and-straps.jsonl",
-  "count": 64
+  "count": 65
  },
  "bottom-brackets": {
   "file": "specs/bottom-brackets.jsonl",
-  "count": 59
+  "count": 60
  },
  "chains": {
   "file": "specs/chains.jsonl",
-  "count": 64
+  "count": 65
  },
  "tools": {
   "file": "specs/tools.jsonl",
@@ -73,7 +73,7 @@
  },
  "grips": {
   "file": "specs/grips.jsonl",
-  "count": 2
+  "count": 4
  },
  "t-shirts": {
   "file": "specs/t-shirts.jsonl",
@@ -81,6 +81,6 @@
  },
  "bric-a-brac": {
   "file": "specs/bric-a-brac.jsonl",
-  "count": 614
+  "count": 616
  }
 }

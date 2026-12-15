@@ -5,9 +5,9 @@
   "handle": "bottom-brackets",
   "description": "",
   "published_at": "2013-05-30T09:19:14+09:00",
-  "updated_at": "2026-12-04T21:02:46+09:00",
+  "updated_at": "2026-12-13T12:42:33+09:00",
   "image": null,
-  "products_count": 60
+  "products_count": 61
  },
  {
   "id": 10188245,
@@ -15,9 +15,9 @@
   "handle": "bric-a-brac",
   "description": null,
   "published_at": "2013-05-25T12:40:56+09:00",
-  "updated_at": "2026-12-06T13:47:01+09:00",
+  "updated_at": "2026-12-13T12:42:38+09:00",
   "image": null,
-  "products_count": 600
+  "products_count": 602
  },
  {
   "id": 9736881,
@@ -25,7 +25,7 @@
   "handle": "chainrings",
   "description": null,
   "published_at": "2013-04-14T02:53:43+09:00",
-  "updated_at": "2026-12-07T21:00:42+09:00",
+  "updated_at": "2026-12-12T21:01:06+09:00",
   "image": null,
   "products_count": 320
  },
@@ -35,9 +35,9 @@
   "handle": "chains",
   "description": "",
   "published_at": "2013-05-25T07:30:09+09:00",
-  "updated_at": "2026-12-06T21:00:47+09:00",
+  "updated_at": "2026-12-13T12:42:36+09:00",
   "image": null,
-  "products_count": 46
+  "products_count": 47
  },
  {
   "id": 10186303,
@@ -45,9 +45,9 @@
   "handle": "clips-and-straps",
   "description": "",
   "published_at": "2013-05-25T07:01:50+09:00",
-  "updated_at": "2026-12-03T21:00:53+09:00",
+  "updated_at": "2026-12-14T21:02:25+09:00",
   "image": null,
-  "products_count": 55
+  "products_count": 56
  },
  {
   "id": 10005519,
@@ -55,7 +55,7 @@
   "handle": "cogs",
   "description": null,
   "published_at": "2013-05-10T11:30:34+09:00",
-  "updated_at": "2026-12-06T21:00:47+09:00",
+  "updated_at": "2026-12-11T21:02:10+09:00",
   "image": null,
   "products_count": 139
  },
@@ -65,9 +65,9 @@
   "handle": "cranks",
   "description": "",
   "published_at": "2013-04-05T09:05:14+09:00",
-  "updated_at": "2026-12-06T21:00:47+09:00",
+  "updated_at": "2026-12-14T21:02:25+09:00",
   "image": null,
-  "products_count": 41
+  "products_count": 46
  },
  {
   "id": 10068537,
@@ -75,9 +75,9 @@
   "handle": "forks",
   "description": null,
   "published_at": "2013-05-16T09:21:38+09:00",
-  "updated_at": "2026-11-27T07:54:22+09:00",
+  "updated_at": "2026-12-11T13:00:51+09:00",
   "image": null,
-  "products_count": 78
+  "products_count": 80
  },
  {
   "id": 9682073,
@@ -85,9 +85,9 @@
   "handle": "frames",
   "description": "",
   "published_at": "2013-04-09T03:53:33+09:00",
-  "updated_at": "2026-12-07T17:05:52+09:00",
+  "updated_at": "2026-12-14T12:16:27+09:00",
   "image": null,
-  "products_count": 1037
+  "products_count": 1040
  },
  {
   "id": 9743449,
@@ -95,9 +95,9 @@
   "handle": "frames-by-price",
   "description": "",
   "published_at": "2013-04-14T23:56:46+09:00",
-  "updated_at": "2026-12-07T17:05:52+09:00",
+  "updated_at": "2026-12-14T12:16:27+09:00",
   "image": null,
-  "products_count": 1037
+  "products_count": 1040
  },
  {
   "id": 9769509,
@@ -105,9 +105,9 @@
   "handle": "frames-by-date",
   "description": "",
   "published_at": "2013-04-17T09:42:59+09:00",
-  "updated_at": "2026-12-07T17:05:52+09:00",
+  "updated_at": "2026-12-14T12:16:27+09:00",
   "image": null,
-  "products_count": 1037
+  "products_count": 1040
  },
  {
   "id": 9790161,
@@ -115,9 +115,9 @@
   "handle": "frame-listings",
   "description": "",
   "published_at": "2013-04-19T11:02:06+09:00",
-  "updated_at": "2026-12-07T17:05:52+09:00",
+  "updated_at": "2026-12-14T12:16:27+09:00",
   "image": null,
-  "products_count": 1037
+  "products_count": 1040
  },
  {
   "id": 9574825,
@@ -145,9 +145,9 @@
   "handle": "grips",
   "description": "",
   "published_at": "2018-05-25T22:02:09+09:00",
-  "updated_at": "2026-11-23T12:03:27+09:00",
+  "updated_at": "2026-12-10T17:07:28+09:00",
   "image": null,
-  "products_count": 2
+  "products_count": 4
  },
  {
   "id": 10187141,
@@ -185,9 +185,9 @@
   "handle": "hubs",
   "description": null,
   "published_at": "2013-05-25T10:58:46+09:00",
-  "updated_at": "2026-12-05T21:01:10+09:00",
+  "updated_at": "2026-12-11T15:32:42+09:00",
   "image": null,
-  "products_count": 324
+  "products_count": 326
  },
  {
   "id": 269588070513,
@@ -205,7 +205,7 @@
   "handle": "pedals",
   "description": null,
   "published_at": "2013-05-25T07:17:20+09:00",
-  "updated_at": "2026-12-07T21:00:42+09:00",
+  "updated_at": "2026-12-14T21:02:25+09:00",
   "image": null,
   "products_count": 128
  },
@@ -225,9 +225,9 @@
   "handle": "saddles",
   "description": "",
   "published_at": "2013-05-25T12:26:40+09:00",
-  "updated_at": "2026-11-28T13:46:59+09:00",
+  "updated_at": "2026-12-13T12:42:37+09:00",
   "image": null,
-  "products_count": 132
+  "products_count": 134
  },
  {
   "id": 10078753,
@@ -235,9 +235,9 @@
   "handle": "seatposts",
   "description": null,
   "published_at": "2013-05-17T04:22:23+09:00",
-  "updated_at": "2026-11-28T13:47:00+09:00",
+  "updated_at": "2026-12-13T12:42:35+09:00",
   "image": null,
-  "products_count": 78
+  "products_count": 81
  },
  {
   "id": 10068895,
@@ -245,9 +245,9 @@
   "handle": "stems",
   "description": null,
   "published_at": "2013-05-16T10:16:54+09:00",
-  "updated_at": "2026-12-07T21:00:42+09:00",
+  "updated_at": "2026-12-13T12:42:35+09:00",
   "image": null,
-  "products_count": 190
+  "products_count": 193
  },
  {
   "id": 57678364785,
